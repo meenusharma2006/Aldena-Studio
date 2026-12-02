@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Essays, notes, and perspectives on brand, design, and the craft of telling better stories.">
+  <title>Journal — Aldena Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="interior-page blog-page">
+  <div data-site-header></div>
+  <main>
+    <section class="journal-intro">
+      <div class="journal-intro-copy">
+        <h1>Studio Journal</h1>
+        <p>What we're thinking about and learning along the way — a place for the conversations and ideas that shape how we build.</p>
+      </div>
+      <div class="journal-controls">
+        <label class="visually-hidden" for="journal-search">Search journal articles</label>
+        <input id="journal-search" type="search" data-journal-search placeholder="Search..." autocomplete="off">
+        <label class="visually-hidden" for="journal-category">Filter journal articles by category</label>
+        <select id="journal-category" data-journal-category>
+          <option value="all">All</option>
+          <option value="design">Design</option>
+          <option value="branding">Branding</option>
+          <option value="development">Development</option>
+          <option value="insights">Insights</option>
+        </select>
+        <p class="journal-count" data-journal-count aria-live="polite">(06)</p>
+      </div>
+    </section>
+    <section class="journal-list" aria-label="Journal articles">
+      <a id="white-space" class="journal-entry" href="#white-space" data-category="design">
+        <div class="journal-image blog-a" role="img" aria-label="White flower on a light background"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Design</span><time datetime="2026-06-02">Jun 2, 2026</time></div><h2>The art of white space in designing user interfaces</h2></div>
+      </a>
+      <a id="brand-voice" class="journal-entry" href="#brand-voice" data-category="branding">
+        <div class="journal-image blog-b" role="img" aria-label="Warm, minimal room interior"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Branding</span><time datetime="2026-06-09">Jun 9, 2026</time></div><h2>Building a brand voice that lasts for our clients</h2></div>
+      </a>
+      <a id="performance" class="journal-entry" href="#performance" data-category="development">
+        <div class="journal-image blog-c" role="img" aria-label="A collaborative design workspace"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Development</span><time datetime="2026-06-16">Jun 16, 2026</time></div><h2>Designing for performance from day one</h2></div>
+      </a>
+      <a id="constraints" class="journal-entry" href="#constraints" data-category="insights">
+        <div class="journal-image blog-d" role="img" aria-label="A thoughtfully styled interior"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Insights</span><time datetime="2026-06-23">Jun 23, 2026</time></div><h2>Why constraints make better design work</h2></div>
+      </a>
+      <a id="color-systems" class="journal-entry" href="#color-systems" data-category="design">
+        <div class="journal-image blog-e" role="img" aria-label="Color palette and design materials"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Design</span><time datetime="2026-06-30">Jun 30, 2026</time></div><h2>Color systems that scale with confidence</h2></div>
+      </a>
+      <a id="wireframe" class="journal-entry" href="#wireframe" data-category="development">
+        <div class="journal-image blog-f" role="img" aria-label="Digital product design in progress"></div>
+        <div class="journal-copy"><div class="blog-meta"><span>Development</span><time datetime="2026-07-07">Jul 7, 2026</time></div><h2>From wireframe to finished digital experience</h2></div>
+      </a>
+      <p class="journal-empty" data-journal-empty hidden>No articles match your search.</p>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="script.js"></script>
+</body>
+</html>
